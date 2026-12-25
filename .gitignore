@@ -1,0 +1,15 @@
+# macOS / Xcode
+.DS_Store
+
+# Xcode 用户级状态（每个人的模拟器选择、断点、打开的文件都不同，不入库）
+xcuserdata/
+*.xcuserstate
+
+# 构建产物
+build/
+DerivedData/
+*.xcresult
+
+# Swift Package Manager
+.swiftpm/
+.build/
