@@ -39,6 +39,10 @@ IOSDemoTests/
 generate_project.py         # 脚本化生成 .xcodeproj（新增源码文件后可重跑）
 ```
 
+## 文章对照
+
+每篇文章对应 Demo 的哪个页面、哪个源码文件、读完怎么动手改，见 [PRACTICE.md](PRACTICE.md)。
+
 ## 演示模块
 
 | 分组 | 模块 |
